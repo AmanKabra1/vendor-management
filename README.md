@@ -45,3 +45,10 @@ Frontend build variable: `API_URL` (backend base URL, read by `frontend/set-env.
 ## Deploy free (Vercel + MongoDB Atlas)
 
 Create two Vercel projects from this repo: root directory `backend` (set the backend variables above) and root directory `frontend` (set `API_URL` to the backend's Vercel URL; output `dist/frontend/browser`). Pushes to `main` redeploy both. Full steps: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+
+## Current deployment
+
+- **Status:** deployed (checked 2026-12-13).
+- **Frontend (Angular):** Vercel, https://vendor-management-jade.vercel.app
+- **Backend (NestJS, serverless):** Vercel, https://vendor-management-x1v1.vercel.app (the frontend's `environment.prod.ts` points here).
+- **Database:** MongoDB Atlas (M0). Optional: Groq (AI chat), Gmail SMTP, Razorpay.
